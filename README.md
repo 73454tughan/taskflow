@@ -18,6 +18,12 @@ Based on the team's stated division of work, Tughan contributed the presentation
 
 Instructor confirmation of the combined scope is still needed. The individual practical assessment and the separate Cross-Application REST API Integration assignment are additional course requirements; this project alone does not establish a final course grade.
 
+## Submission links
+
+- **GitHub repository:** https://github.com/73454tughan/taskflow
+- **YouTube recording (unlisted):** https://www.youtube.com/watch?v=CNI4OjsNAoI
+- **Editable PowerPoint:** https://github.com/73454tughan/taskflow/blob/main/presentation.pptx
+
 ## Learning objectives
 
 1. Trace an HTTP request through a browser, API, service, repository and relational database.
